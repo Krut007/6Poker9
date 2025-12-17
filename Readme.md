@@ -20,6 +20,9 @@ A state-driven, multiplayer poker game for up to five players. This app offers a
 - [Features](#features)
 - [The rules of Poker](#the-rules-of-poker)
 
+## How to run
+Run this program using Scala SBT. Simply execute `sbt run` and follow the on-screen instructions.
+
 ## Start of the Game
 Players arrive at the ScalApp page. They chose 6poker9 and enter the userIds of the players, that can go from 2 up to 5.
 Then the game is launched.
